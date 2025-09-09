@@ -1,0 +1,197 @@
+.text-compare {
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+  width: 100%;
+}
+
+.compare-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.compare-head-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.compare-head-left .dropdown {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 8px 12px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  color: #383a48;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.compare-head-left .format-check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #383a48;
+}
+
+.compare-head-left .format-check input {
+  width: 20px;
+  height: 20px;
+}
+
+.compare-head .new {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  padding: 8px 12px;
+  background-color: #383a4899;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.compare-head .new .add-icon {
+  width: 24px;
+  height: 24px;
+}
+
+.text-compare .line {
+  height: 1px;
+  background-color: #e0e0e0;
+  margin: 0 0px 20px 0px;
+}
+
+.compare-body {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 20px;
+  overflow: hidden;
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.compare-body .text-area {
+  width: 100%;
+}
+
+.compare-body .text-area textarea {
+  width: 100%;
+  height: 432px;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  resize: none;
+  border: none;
+  background-color: #f0f7ff;
+  outline: none;
+  color: #383a4899;
+}
+
+.compare-body .middle-arrow {
+  font-size: 42px;
+}
+
+.compare-footer {
+  text-align: center;
+  font-size: 14px;
+  color: #383a48;
+}
+
+.compare-btn {
+  background-color: #4571E4;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 16px;
+  font-size: 14px;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+.compare-btn:hover {
+  background-color: #6283d4;
+}
+
+.compare-body .text-area .result {
+  width: 100%;
+  height: 432px;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  resize: none;
+  border: none;
+  background-color: #f0f7ff;
+  outline: none;
+  color: #383a4899;
+  white-space: pre-wrap;
+  overflow-y: auto;
+}
+
+.compare-result {
+  margin-top: 20px;
+  padding: 10px;
+  border: 1px solid #ddd;
+  background: #f9f9f9;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .app-container {
+    flex-direction: column;
+    overflow-x: hidden;
+  }
+}
+
+@media (max-width: 400px) {
+  .text-compare {
+    margin-bottom: -40px;
+  }
+  .compare-head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+
+  .compare-head-left {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    width: 100%;
+  }
+
+  /* Body becomes column */
+  .compare-body {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 15px;
+  }
+
+  /* Textareas shrink for small screens */
+  .compare-body .text-area textarea,
+  .compare-body .text-area .result {
+    height: 200px;
+    font-size: 13px;
+  }
+
+  /* Arrow goes to center */
+  .compare-body .middle-arrow {
+    transform: rotate(90deg);
+    font-size: 32px;
+    margin: 0 auto;
+  }
+
+  /* Button full width for easier tap */
+  .compare-btn {
+    width: 100%;
+    padding: 12px;
+    font-size: 15px;
+  }
+}

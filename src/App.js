@@ -1,24 +1,26 @@
-import logo from './logo.svg';
-import './App.css';
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import Sidebar from "./container/sidebar/SideBar.jsx";
+import TextCompare from "./container/text compare/TextCompare.jsx";
+import MartlMweri from "./container/martl mweri/MartlMweri";
+import Text from "./container/text/Text";
+import Sound from "./container/xma/Sound";
+import Convert from "./container/konvertacia/Convert";
+import "./App.css";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <Router>
+      <div className="app-container">
+        <Sidebar />
+          <Routes>
+            <Route path="/" element={<MartlMweri />} />
+            <Route path="/compare" element={<TextCompare />} />
+            <Route path="/sound" element={<Sound />} />
+            <Route path="/text" element={<Text />} />
+            <Route path="/convert" element={<Convert />} />
+          </Routes>
+      </div>
+    </Router>
   );
 }
 
