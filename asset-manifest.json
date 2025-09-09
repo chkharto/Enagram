@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Enagram/static/css/main.c7ff9ecc.css",
+    "main.js": "/Enagram/static/js/main.083b6a9b.js",
+    "index.html": "/Enagram/index.html",
+    "main.c7ff9ecc.css.map": "/Enagram/static/css/main.c7ff9ecc.css.map",
+    "main.083b6a9b.js.map": "/Enagram/static/js/main.083b6a9b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c7ff9ecc.css",
+    "static/js/main.083b6a9b.js"
+  ]
+}
